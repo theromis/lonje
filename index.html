@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lonje Games</title>
+<meta name="description" content="Puzzle games by Lonje: Bubble Stop and Jumpy Arcade.">
+<meta property="og:title" content="Lonje Games">
+<meta property="og:description" content="Puzzle games: Bubble Stop and Jumpy Arcade.">
+<meta property="og:image" content="https://theromis.github.io/lonje/img/bubble-stop-wide.jpg">
+<link rel="icon" href="img/bubble-stop.png">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    color: #eef1f6; background: #111722;
+    background-image: radial-gradient(1200px 600px at 20% -10%, #24324a 0%, transparent 60%);
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 32px; }
+  header { text-align: center; margin-bottom: 36px; }
+  h1 { font-size: 40px; margin: 0; letter-spacing: -0.5px; }
+  header p { margin: 6px 0 0; color: #a9b4c6; }
+  .game {
+    background: #1a2232; border: 1px solid #2a3549; border-radius: 22px;
+    overflow: hidden; margin-bottom: 28px;
+  }
+  .game > img { display: block; width: 100%; aspect-ratio: 1024 / 500; object-fit: cover; }
+  .body { padding: 20px 22px 24px; }
+  .title { display: flex; align-items: center; gap: 14px; }
+  .title img { width: 64px; height: 64px; border-radius: 15px; }
+  h2 { font-size: 26px; margin: 0; }
+  .title p { margin: 0; color: #a9b4c6; font-size: 15px; }
+  .pitch { margin: 14px 0 18px; }
+  .stores { display: flex; flex-wrap: wrap; gap: 10px; }
+  .stores a {
+    display: inline-flex; align-items: center; padding: 11px 18px; border-radius: 12px;
+    background: #eef1f6; color: #111722; font-weight: 600; text-decoration: none;
+  }
+  .stores a:hover, .stores a:focus-visible { background: #ffffff; outline: 2px solid #7fb3ff; }
+  footer { text-align: center; color: #7c879a; font-size: 14px; margin-top: 8px; }
+  footer a { color: #a9b4c6; }
+  @media (max-width: 520px) { h1 { font-size: 32px; } .stores a { flex: 1 1 100%; justify-content: center; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Lonje Games</h1>
+    <p>Puzzle games</p>
+  </header>
+
+  <section class="game" id="bubble-stop">
+    <img src="img/bubble-stop-wide.jpg" alt="Bubble Stop: a frog pulls a barrel with its tongue to plug a spring">
+    <div class="body">
+      <div class="title">
+        <img src="img/bubble-stop.png" alt="">
+        <div>
+          <h2>Bubble Stop</h2>
+          <p>iPhone · iPad · Apple Watch · Android · Windows</p>
+        </div>
+      </div>
+      <p class="pitch">Hop, slide barrels and pull them with a sticky tongue to plug the bubbling springs in calm puzzle
+        cellars. 63 rooms, no words, no ads: children play it on their own.</p>
+      <div class="stores">
+        <a href="https://apps.apple.com/app/id6842102231">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.lonje.bubblestop">Google Play</a>
+        <a href="https://apps.microsoft.com/detail/9PMPXJ30Q6H5">Microsoft Store</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="game" id="jumpy-arcade">
+    <img src="img/jumpy-arcade-wide.jpg" alt="Jumpy Arcade: a voxel strawberry leaps up a neon tower">
+    <div class="body">
+      <div class="title">
+        <img src="img/jumpy-arcade.png" alt="">
+        <div>
+          <h2>Jumpy Arcade</h2>
+          <p>iPhone · iPad · Android</p>
+        </div>
+      </div>
+      <p class="pitch">Leap a sticky strawberry up a neon tower. Pull, aim and let go: one hand-made puzzle on every
+        floor.</p>
+      <div class="stores">
+        <a href="https://apps.apple.com/app/id6446126962">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.lonje.jumpjump">Google Play</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Roman Vasilyev</p>
+    <p>Privacy: <a href="https://theromis.github.io/bubblestop-privacy/">Bubble Stop</a> ·
+      <a href="https://theromis.github.io/jumpyarcade-privacy/">Jumpy Arcade</a></p>
+  </footer>
+</main>
+</body>
+</html>
